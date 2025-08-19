@@ -140,20 +140,20 @@
     <div class="balloon b4"></div>
 
     <section class="card" aria-live="polite">
-      <p class="eyebrow">Hey...It's Your Day 🎂</p>
-      <h1>Happy Birthday, <span id="who"></span>! 🎉</h1>
+      <p class="eyebrow">Hey....It's Your Day 🎂</p>
+      <h1>Happy Birthday, <span id="who"> my everything</span>! 🎉</h1>
       <p class="subtitle">Wishing you a year full of joy, health, adventures and sweet surprises.</p>
 
       <p id="message" class="message"></p>
 
       <div class="row" style="margin-top:10px">
         <input id="nameInput" type="text" placeholder="Enter your name" />
-        <!-- <button id="personalize">Personalize</button> -->
-        <button id="celebrate">Celebrate 🎊</button>
+        <button id="personalize">Celebrate 🎊</button>
+        <!-- <button id="celebrate">Celebrate 🎊</button> -->
         <!-- <button id="share" class="ghost" title="Copy a cute birthday wish to share">Copy Wish</button> -->
       </div>
 
-      <p class="footer">Remember: Your man is not going anywhere, so focus on your career </p>
+      <p class="footer">Remember : Your man is not going anywhere, so try to focus on your carrer and make your parents proud ✨</p>
     </section>
   </div>
 
@@ -175,12 +175,12 @@
 
     // Personalize name
     const whoSpan = document.getElementById('who');
-    // document.getElementById('personalize').addEventListener('click', ()=>{
-    //   const name = document.getElementById('nameInput').value.trim();
-    //   whoSpan.textContent = name || 'Friend';
-    //   shootConfetti(240);
-    //   burstFireworks();
-    // });
+    document.getElementById('personalize').addEventListener('click', ()=>{
+      const name = document.getElementById('nameInput').value.trim();
+      whoSpan.textContent = name || 'Friend';
+      shootConfetti(240);
+      burstFireworks();
+    });
 
     // Copy wish
     // document.getElementById('share').addEventListener('click', async ()=>{
@@ -192,10 +192,10 @@
     // });
 
     // Celebrate
-    document.getElementById('celebrate').addEventListener('click', ()=>{
-      shootConfetti(300);
-      burstFireworks();
-    });
+    // document.getElementById('celebrate').addEventListener('click', ()=>{
+    //   shootConfetti(300);
+    //   burstFireworks();
+    // });
 
     // Confetti
     const confetti = document.getElementById('confetti');
